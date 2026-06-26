@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDTEBS6G0P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HDTEBS6G0P');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Scope Creep Cost Calculator</title>
+  <meta name="description" content="Have a question or suggestion? Contact the Scope Creep Cost Calculator team. We'd love to hear from you.">
+  <link rel="canonical" href="https://scope-creep-cost-calculator.pages.dev/contact.html">
+  
+  <meta property="og:title" content="Contact Us — Scope Creep Cost Calculator">
+  <meta property="og:description" content="Have a question or suggestion? Contact the Scope Creep Cost Calculator team.">
+  <meta property="og:url" content="https://scope-creep-cost-calculator.pages.dev/contact.html">
+  <meta property="og:type" content="website">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us — Scope Creep Cost Calculator">
+  <meta name="twitter:description" content="Have a question or suggestion? Contact us.">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { primary: { 50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 800: '#1e40af', 900: '#1e3a8a' } } } }
+    }
+  </script>
+  <style>
+    
+    
+    
+    .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #3b82f6 100%); }
+    .dark .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #1d4ed8 100%); }
+    .form-input { @apply w-full px-4 py-3 border-2 border-gray-300 bg-white text-gray-900 placeholder-gray-500 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-all duration-200; }
+    .dark .form-input { @apply bg-slate-800 border-slate-500 text-white placeholder-slate-400; }
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <nav class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 bg-white/95 backdrop-blur-sm shadow-sm dark:bg-slate-900/95">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="./index.html" class="text-xl font-bold text-primary-600 dark:text-primary-400">Scope Creep Cost Calculator</a>
+        <div class="hidden md:flex items-center space-x-6">
+          <a href="./index.html#calculator" class="hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Calculator</a>
+          <a href="./blog/index.html" class="hover:text-primary-600 dark:hover:text-primary-400 transition-colors">Blog</a>
+          <a href="./about.html" class="hover:text-primary-600 dark:hover:text-primary-400 transition-colors">About</a>
+        </div>
+        <div class="flex items-center space-x-3">
+          <button id="theme-toggle" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" aria-label="Toggle dark mode">
+            <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
+            <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="pt-24 pb-12 hero-gradient">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
+      <p class="text-xl text-blue-100">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    </div>
+  </header>
+
+  <main class="py-16 md:py-24 transition-colors duration-300 bg-white dark:bg-slate-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- Contact Form -->
+        <div>
+          <h2 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Send a Message</h2>
+          <form id="contact-form" class="space-y-6">
+            <div>
+              <label for="name" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Full Name *</label>
+              <input type="text" id="name" name="name" required class="form-input" placeholder="John Doe">
+            </div>
+            
+            <div>
+              <label for="email" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Email Address *</label>
+              <input type="email" id="email" name="email" required class="form-input" placeholder="john@example.com">
+            </div>
+            
+            <div>
+              <label for="subject" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Subject</label>
+              <select id="subject" name="subject" class="form-input">
+                <option value="general">General Inquiry</option>
+                <option value="calculator">Calculator Feedback</option>
+                <option value="blog">Blog Suggestions</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="bug">Report a Bug</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">Message *</label>
+              <textarea id="message" name="message" rows="6" required class="form-input" placeholder="Tell us how we can help..."></textarea>
+            </div>
+            
+            <button type="submit" class="w-full px-8 py-4 bg-primary-600 text-white text-lg font-semibold rounded-xl hover:bg-primary-700 transition-all duration-200 shadow-lg hover:shadow-xl flex items-center justify-center">
+              <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+        
+        <!-- Contact Info -->
+        <div>
+          <h2 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Other Ways to Reach Us</h2>
+          
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <div class="p-3 bg-primary-100 dark:bg-primary-900/30 rounded-lg">
+                <i data-lucide="mail" class="w-6 h-6 text-primary-600 dark:text-primary-400"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Email</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">For general inquiries and support requests.</p>
+                <a href="mailto:hello@scope-creep-cost-calculator.pages.dev" class="text-primary-600 dark:text-primary-400 text-sm">hello@scope-creep-cost-calculator.pages.dev</a>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+              <div class="p-3 bg-accent-100 dark:bg-accent-900/30 rounded-lg">
+                <i data-lucide="book-open" class="w-6 h-6 text-accent-600 dark:text-accent-400"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Resources</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">Check our FAQ for common questions before reaching out.</p>
+                <a href="./faq.html" class="text-primary-600 dark:text-primary-400 text-sm">Visit FAQ Page</a>
+              </div>
+            </div>
+            
+            <div class="flex items-start space-x-4">
+              <div class="p-3 bg-blue-100 dark:bg-blue-900/30 rounded-lg">
+                <i data-lucide="newspaper" class="w-6 h-6 text-blue-600 dark:text-blue-400"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Blog</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm">Read our latest articles on scope management.</p>
+                <a href="./blog/index.html" class="text-primary-600 dark:text-primary-400 text-sm">Browse Blog</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mt-12 p-6 rounded-xl bg-gray-50 dark:bg-slate-800">
+            <h3 class="font-semibold text-gray-900 dark:text-white mb-3">Suggest a Topic</h3>
+            <p class="text-gray-600 dark:text-gray-300 text-sm mb-4">Have a topic idea for our blog? We're always looking for content that helps the project management community. Let us know!</p>
+            <button onclick="document.getElementById('subject').value='blog'; document.getElementById('message').focus();" class="text-primary-600 dark:text-primary-400 text-sm font-medium hover:underline">Start a suggestion &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-12 bg-gray-900 dark:bg-slate-950 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <h3 class="text-lg font-semibold text-white mb-4">Scope Creep Cost Calculator</h3>
+          <p class="text-gray-400 text-sm">Quantify the hidden costs of unchecked scope changes.</p>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4">Tools</h4>
+          <ul class="space-y-2 text-sm"><li><a href="./index.html#calculator" class="text-gray-400 hover:text-white transition-colors">Calculator</a></li><li><a href="./blog/index.html" class="text-gray-400 hover:text-white transition-colors">Blog</a></li></ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm"><li><a href="./faq.html" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li><li><a href="./about.html" class="text-gray-400 hover:text-white transition-colors">About</a></li></ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4">Legal</h4>
+          <ul class="space-y-2 text-sm"><li><a href="./privacy.html" class="text-gray-400 hover:text-white transition-colors">Privacy</a></li><li><a href="./terms.html" class="text-gray-400 hover:text-white transition-colors">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center"><p class="text-gray-400 text-sm">&copy; 2025 Scope Creep Cost Calculator. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const themeToggle = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+    if (localStorage.getItem('theme') === 'dark') { html.classList.add('dark'); } else { html.classList.remove('dark'); }
+    themeToggle.addEventListener('click', () => {
+      html.classList.toggle('dark');
+      localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    });
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your message! We will get back to you shortly.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
